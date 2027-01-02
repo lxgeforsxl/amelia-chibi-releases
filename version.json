@@ -1,7 +1,8 @@
 {
-  "version": "1.3.0",
-  "tag": "1.3.0",
-  "exeUrl": "https://github.com/lxgeforsxl/amelia-chibi-releases/releases/download/1.3.0/AmeliaChibiOverlay.exe",
-  "zipUrl": "https://github.com/lxgeforsxl/amelia-chibi-releases/releases/download/1.3.0/AmeliaChibi_v1.3.0.zip",
-  "notes": "Стартовый релиз на GitHub."
+  "version": "1.3.1",
+  "exeUrl": "https://github.com/lxgeforsxl/amelia-chibi-releases/releases/download/v1.3.1/AmeliaChibiOverlay.exe",
+  "zipUrl": "https://github.com/lxgeforsxl/amelia-chibi-releases/releases/download/v1.3.1/AmeliaChibi_v1.3.1.zip",
+  "sha256": "DD4A0D7939E69D01E2D961933D0DE8D8A3BF1BAA06E06EAE255B412A3093BE0F",
+  "notes": "Update: добавлено быстрое открытие папки с музыкой (music\\) из меню трея («Музыка» -> «Открыть папку с музыкой…») и из радиального меню музыки («Папка с музыкой»).",
+  "publishedAt": "2027-01-02"
 }
